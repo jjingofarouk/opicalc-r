@@ -1,0 +1,13 @@
+Package: opicalc
+Title: Client for the OpiCalc Clinical Knowledge API
+Version: 1.0.0
+Authors@R: person("OpiCalc", "Support", email = "hello@opicalc.com", role = c("aut", "cre"))
+Description: Accesses structured drug information, interaction screening,
+    clinical calculator computations and guideline search through the
+    OpiCalc HTTP API. An API key is required for authenticated requests.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.2.0)
+Imports: curl, jsonlite
+URL: https://www.opicalc.com/developers, https://github.com/jjingofarouk/opicalc-r
+BugReports: https://github.com/jjingofarouk/opicalc-r/issues
