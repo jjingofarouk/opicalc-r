@@ -4,11 +4,10 @@ An R client for structured drug data, interaction screening, supported clinical 
 
 ## Install
 
-Until a registry release is accepted, install the tagged source with remotes.
+Install from R-universe.
 
 ```r
-install.packages("remotes")
-remotes::install_github("jjingofarouk/opicalc-r@v1.0.1")
+install.packages("opicalc", repos = c("https://jjingofarouk.r-universe.dev", "https://cloud.r-project.org"))
 ```
 
 Create an API key at [OpiCalc Developers](https://www.opicalc.com/developers) and set `OPICALC_API_KEY` in your environment. Keep it out of source control and shared notebooks.
@@ -29,3 +28,5 @@ opicalc_usage(client)
 Responses are lists. The client raises an error for unsuccessful HTTP responses. Examples use synthetic inputs. Clinical outputs require appropriate professional review.
 
 [API documentation](https://www.opicalc.com/developers/docs) · [Contact](mailto:hello@opicalc.com)
+
+[OpiCalc R setup guide](https://www.opicalc.com/developers/integrations/r?utm_source=github&utm_medium=repository&utm_campaign=r_integration&utm_content=readme)
