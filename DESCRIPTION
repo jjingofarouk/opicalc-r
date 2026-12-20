@@ -1,6 +1,6 @@
 Package: opicalc
 Title: Client for the OpiCalc Clinical Knowledge API
-Version: 1.0.0
+Version: 1.0.1
 Authors@R: person("OpiCalc", "Support", email = "hello@opicalc.com", role = c("aut", "cre"))
 Description: Accesses structured drug information, interaction screening,
     clinical calculator computations and guideline search through the

@@ -8,7 +8,7 @@ Until a registry release is accepted, install the tagged source with remotes.
 
 ```r
 install.packages("remotes")
-remotes::install_github("jjingofarouk/opicalc-r@v1.0.0")
+remotes::install_github("jjingofarouk/opicalc-r@v1.0.1")
 ```
 
 Create an API key at [OpiCalc Developers](https://www.opicalc.com/developers) and set `OPICALC_API_KEY` in your environment. Keep it out of source control and shared notebooks.
