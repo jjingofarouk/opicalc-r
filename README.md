@@ -10,7 +10,7 @@ Install from R-universe.
 install.packages("opicalc", repos = c("https://jjingofarouk.r-universe.dev", "https://cloud.r-project.org"))
 ```
 
-Create an API key at [OpiCalc Developers](https://www.opicalc.com/developers) and set `OPICALC_API_KEY` in your environment. Keep it out of source control and shared notebooks.
+Create an API key at [OpiCalc Developers](https://www.opicalc.com/developers/sandbox?utm_source=github&utm_medium=developer_referral&utm_campaign=r_integration&utm_content=readme#dashboard) and set `OPICALC_API_KEY` in your environment. Keep it out of source control and shared notebooks.
 
 ```r
 library(opicalc)
